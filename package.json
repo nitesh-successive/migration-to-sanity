@@ -1,0 +1,35 @@
+{
+  "name": "migration-to-sanity",
+  "private": true,
+  "version": "1.0.0",
+  "main": "package.json",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@portabletext/block-tools": "^3.5.7",
+    "@sanity/client": "^7.11.2",
+    "@sanity/document-internationalization": "^4.0.0",
+    "@sanity/vision": "^4.11.0",
+    "axios": "^1.12.2",
+    "jsdom": "^27.0.0",
+    "nanoid": "^5.1.6",
+    "node-fetch": "^3.3.2",
+    "qs": "^6.14.0",
+    "sanity": "^4.11.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.28",
+    "prettier": "^3.5",
+    "typescript": "^5.8"
+  },
+  "prettier": {
+    "semi": false,
+    "printWidth": 100,
+    "bracketSpacing": false,
+    "singleQuote": true
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_createdAt": "2025-10-08T05:26:26Z",
+  "_id": "7YAPOpJafhVNDYflc9dtTb",
+  "_rev": "39tr2dGATJPXMGnTVfjDl5",
+  "_type": "page",
+  "_updatedAt": "2025-10-08T06:38:39Z",
+  "body": [
+    {
+      "_key": "vp9pd9FNPxFY",
+      "_type": "reservations",
+      "code": "Reservation",
+      "icon": {
+        "_key": "MdH8Hmedqf0j",
+        "_type": "image",
+        "asset": {
+          "_ref": "image-e588e95ad239a289a8cb498c36c87932b5fa9459-33x32-png",
+          "_type": "reference"
+        }
+      },
+      "internalName": "Reservation",
+      "label": "予約・確認",
+      "tabs": [
+        {
+          "_key": "L-BnlFpydw1e",
+          "_type": "item",
+          "code": "reservations",
+          "label": "予約済み"
+        },
+        {
+          "_key": "bvsJfZHguOD2",
+          "_type": "item",
+          "code": "past-reservation",
+          "label": "過去の予約"
+        }
+      ]
+    },
+    {
+      "_key": "YEWloCd0pkb8",
+      "_type": "reservationDetails",
+      "code": "Reserved",
+      "internalName": "Reserved",
+      "labels": [
+        {
+          "_key": "LP5MtvIuJGHR",
+          "_ref": "7YAPOpJafhVNDYflc9Xo1D",
+          "_type": "reference"
+        },
+        {
+          "_key": "DU_H0P5712OE",
+          "_ref": "39tr2dGATJPXMGnTVfWlUZ",
+          "_type": "reference"
+        },
+        {
+          "_key": "_45ehcP0qDSY",
+          "_ref": "39tr2dGATJPXMGnTVfWlil",
+          "_type": "reference"
+        },
+        {
+          "_key": "xA_4B14TVn88",
+          "_ref": "39tr2dGATJPXMGnTVfWnYJ",
+          "_type": "reference"
+        },
+        {
+          "_key": "sZoGwwwH1TH-",
+          "_ref": "7YAPOpJafhVNDYflc9Xku7",
+          "_type": "reference"
+        },
+        {
+          "_key": "idab-_ltNZlw",
+          "_ref": "39tr2dGATJPXMGnTVfWoHj",
+          "_type": "reference"
+        },
+        {
+          "_key": "d5CjaWcwasRR",
+          "_ref": "39tr2dGATJPXMGnTVfWoHj",
+          "_type": "reference"
+        }
+      ],
+      "links": [
+        {
+          "_key": "b9JLwNOPWNO-",
+          "_ref": "39tr2dGATJPXMGnTVfaLPn",
+          "_type": "reference"
+        }
+      ]
+    },
+    {
+      "_key": "VPXP-HluTev7",
+      "_type": "reservationDetails",
+      "code": "PastReservations",
+      "internalName": "PastReservations",
+      "labels": [
+        {
+          "_key": "pmubaMpXBoLo",
+          "_ref": "7YAPOpJafhVNDYflc9XoYB",
+          "_type": "reference"
+        },
+        {
+          "_key": "Anse-B7eLwz9",
+          "_ref": "39tr2dGATJPXMGnTVfWlUZ",
+          "_type": "reference"
+        },
+        {
+          "_key": "Z9BQMDGZ1u39",
+          "_ref": "7YAPOpJafhVNDYflc9Xo1D",
+          "_type": "reference"
+        },
+        {
+          "_key": "uCYlCCu2KhhD",
+          "_ref": "39tr2dGATJPXMGnTVfWnYJ",
+          "_type": "reference"
+        },
+        {
+          "_key": "_NuV7E5-pJmd",
+          "_ref": "7YAPOpJafhVNDYflc9Xku7",
+          "_type": "reference"
+        },
+        {
+          "_key": "uBlk-XpEcANn",
+          "_ref": "39tr2dGATJPXMGnTVfWoHj",
+          "_type": "reference"
+        },
+        {
+          "_key": "lLcjZ1Pz9iYl",
+          "_ref": "39tr2dGATJPXMGnTVfWoHj",
+          "_type": "reference"
+        },
+        {
+          "_key": "4yO-MYQ6ljOy",
+          "_ref": "7YAPOpJafhVNDYflc9Xqkl",
+          "_type": "reference"
+        },
+        {
+          "_key": "jODdIhKgZDzk",
+          "_ref": "39tr2dGATJPXMGnTVfWp3z",
+          "_type": "reference"
+        }
+      ],
+      "links": [
+        {
+          "_key": "TrPVpCzfU8me",
+          "_ref": "39tr2dGATJPXMGnTVfaLPn",
+          "_type": "reference"
+        },
+        {
+          "_key": "3Toa8mB4WVlg",
+          "_ref": "39tr2dGATJPXMGnTVfaLxr",
+          "_type": "reference"
+        }
+      ]
+    },
+    {
+      "_key": "xSe727M737cK",
+      "_type": "item",
+      "code": "EmptyState",
+      "label": "予約データがありません"
+    }
+  ],
+  "breadcrumbLabel": "予約確認",
+  "breadcrumbs": [
+    {
+      "_key": "XRD4NBp_Kcft",
+      "_ref": "7YAPOpJafhVNDYflc9dktP",
+      "_type": "reference"
+    },
+    {
+      "_key": "S5T9Dh06NG1M",
+      "_ref": "39tr2dGATJPXMGnTVfbgeZ",
+      "_type": "reference"
+    }
+  ],
+  "code": "ja-JPBookingConfirmation",
+  "documentId": "v54oo5f8omezeu0ykn0ze4fc",
+  "internalName": "Reservations",
+  "label": "Reservation",
+  "language": "jp",
+  "slug": "/my-page/booking-confirmation/reservations"
+}
