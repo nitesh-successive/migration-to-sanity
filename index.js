@@ -1,6 +1,6 @@
-import { IS_RELATION } from "./config"
-import { migrateCollection } from "./migration"
-import { COLLECTION_ORDER, migration } from "./mapping"
+import { IS_RELATION } from "./config.js"
+import { migrateCollection } from "./migration.js"
+import { COLLECTION_ORDER, migration } from "./mapping.js"
 
 
 /* ===========================
